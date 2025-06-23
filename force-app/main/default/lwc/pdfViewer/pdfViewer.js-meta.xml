@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>63.0</apiVersion>
+    <description>Displays the PDF who's content document link is passed in.</description>
+    <isExposed>true</isExposed>
+    <masterLabel>Pdf Viewer</masterLabel>
+</LightningComponentBundle>
